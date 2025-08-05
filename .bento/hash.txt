@@ -1,0 +1,118 @@
+Version=56
+LANGUAGE=EN
+Folders=27
+Pages=71
+UIXlate=False, DebugUIXlate=False, Language=EN
+
+contents.txt • 251905.031925
+filestruc.txt
+index.adoc • Developer documentation PIX
+manifest.txt • 254117.084100
+raw.adoc • 2D CAD
+1_OverviewandScope\contents.txt • 253917.083919
+1_OverviewandScope\index.adoc • Scope and development steps
+1_OverviewandScope\Version1.adoc • Version1: Basic functionality
+1_OverviewandScope\Version2.adoc • Version2: Integration, cleanup
+1_OverviewandScope\Version3.adoc • Version 3: Sheet metal fct / API
+2_FunctReq\contents.txt • 253917.083919
+2_FunctReq\index.adoc • UI Funcitons
+4_Core\contents.txt • 253917.083919
+4_Core\ImportExport.adoc • Import and Export
+4_Core\index.adoc • Core Functions
+7_Codestructure\contents.txt • 253917.083919
+7_Codestructure\index.adoc • Code structure
+8_API\contents.txt • 253917.083919
+8_API\index.adoc • Structure of API's
+9_Architecture\contents.txt • 253917.083919
+9_Architecture\index.adoc • Architecture
+2_FunctReq\1_General\2DCAD.adoc • 
+2_FunctReq\1_General\additional.adoc • Zoom, Pan and Origin
+2_FunctReq\1_General\Basic.adoc • Picking mechanisms
+2_FunctReq\1_General\contents.txt • 253917.083919
+2_FunctReq\1_General\GridandLayers.adoc • Grid and Layers
+2_FunctReq\1_General\index.adoc • General
+2_FunctReq\1_General\UI.adoc • UI, toolbars and general
+2_FunctReq\1_General\UI2.adoc • Advanced commands
+2_FunctReq\2_create\Arrays.adoc • Arrays
+2_FunctReq\2_create\contents.txt • 253917.083919
+2_FunctReq\2_create\Cornerandgeometrychanges.adoc • Corner  and geometry changes
+2_FunctReq\2_create\Drawingtools.adoc • Line, Arc, Rect
+2_FunctReq\2_create\EditingTools.adoc • Editing Tools
+2_FunctReq\2_create\Geometricelements.adoc • Geometric elements
+2_FunctReq\2_create\index.adoc • Basic functions
+2_FunctReq\2_create\Measure.adoc • Measure
+2_FunctReq\2_create\Notches.adoc • Notches
+2_FunctReq\2_create\OffsetEdge.adoc • Offset Edge
+2_FunctReq\2_create\Operations.adoc • Operations
+2_FunctReq\2_create\UnionIntersecti.adoc • Union, Intersection, Subtraction
+2_FunctReq\3_BendandCutfunctional\Bendlinetool.adoc • Bend line tool
+2_FunctReq\3_BendandCutfunctional\BendRelief.adoc • Bend Relief
+2_FunctReq\3_BendandCutfunctional\contents.txt • 253917.083919
+2_FunctReq\3_BendandCutfunctional\CornerClosing.adoc • Corner Closing
+2_FunctReq\3_BendandCutfunctional\CornerRelief.adoc • Corner Relief
+2_FunctReq\3_BendandCutfunctional\EditBendInforma.adoc • Edit Bend Information
+2_FunctReq\3_BendandCutfunctional\Flangedesign.adoc • Flange design
+2_FunctReq\3_BendandCutfunctional\FoldtoDModel.adoc • Fold to 3D Model
+2_FunctReq\3_BendandCutfunctional\index.adoc • Sheet metal functionality.
+2_FunctReq\3_BendandCutfunctional\shaperec.adoc • 2D Shape Recognition
+2_FunctReq\3_BendandCutfunctional\Sheetmetaltools.adoc • Notches and Cutouts
+2_FunctReq\4_Modify\Blockhandling.adoc • Block handling
+2_FunctReq\4_Modify\contents.txt • 253917.083919
+2_FunctReq\4_Modify\index.adoc • Advanced functions
+2_FunctReq\4_Modify\IrregularArray.adoc • Irregular Array
+2_FunctReq\4_Modify\MagnifyArea.adoc • Magnify Area
+2_FunctReq\4_Modify\PlaneExtract.adoc • Plane Extract
+2_FunctReq\4_Modify\Polylines.adoc • Edit polylines
+2_FunctReq\5_annotate\contents.txt • 253917.083919
+2_FunctReq\5_annotate\Dimensioning.adoc • Dimensioning
+2_FunctReq\5_annotate\DimensioningandAnnotation.adoc • Dimensioning and Annotation
+2_FunctReq\5_annotate\index.adoc • Text and annotations
+2_FunctReq\5_annotate\Info.adoc • Info
+2_FunctReq\5_annotate\TruetypeText.adoc • Truetype Text
+2_FunctReq\9_complex\Arraysandshapemaker.adoc • Arrays and shape maker
+2_FunctReq\9_complex\contents.txt • 253917.083919
+2_FunctReq\9_complex\Digitizer.adoc • Digitizer
+2_FunctReq\9_complex\index.adoc • Addon functions
+2_FunctReq\9_complex\ParametricDucts.adoc • Parametric Ducts
+2_FunctReq\9_complex\ParametricScrip.adoc • Parametric Script
+4_Core\4_MetaDataExtraction\contents.txt • 253917.083919
+4_Core\4_MetaDataExtraction\index.adoc • Meta Data Extraction
+4_Core\5_Comparison\Bendtolerant.adoc • Bend *tolerant*
+4_Core\5_Comparison\contents.txt • 253917.083919
+4_Core\5_Comparison\Exact.adoc • Exact
+4_Core\5_Comparison\index.adoc • Comparison
+4_Core\6_GeometricalAnalysisa\cleanup.adoc • cleanup
+4_Core\6_GeometricalAnalysisa\contents.txt • 253917.083919
+4_Core\6_GeometricalAnalysisa\DuplicateContours.adoc • Duplicate Contours
+4_Core\6_GeometricalAnalysisa\index.adoc • Analysis Repairing and Healing
+4_Core\6_GeometricalAnalysisa\OpenContours.adoc • Open Contours
+4_Core\6_GeometricalAnalysisa\SmallElements.adoc • Small Elements
+4_Core\6_GeometricalAnalysisa\Smoothing.adoc • Smoothing
+4_Core\6_GeometricalAnalysisa\SplineApproximation.adoc • Spline Approximation
+4_Core\7_DXFExtractionandClea\contents.txt • 253917.083919
+4_Core\7_DXFExtractionandClea\index.adoc • DXF Extraction and Cleanup
+4_Core\8_MacrorespScriptExecu\contents.txt • 253917.083919
+4_Core\8_MacrorespScriptExecu\index.adoc • Script Execution
+4_Core\9_TextInsertion\contents.txt • 253917.083919
+4_Core\9_TextInsertion\index.adoc • Text Insertion
+8_API\PixCore\contents.txt • 253917.083919
+8_API\PixCore\index.adoc • PixCore
+8_API\PixOps\contents.txt • 253917.083919
+8_API\PixOps\index.adoc • PixOps
+9_Architecture\13_Integrationwiththeen\contents.txt • 253917.083919
+9_Architecture\13_Integrationwiththeen\index.adoc • Integration
+9_Architecture\14_SupportforAutoProces\contents.txt • 253917.083919
+9_Architecture\14_SupportforAutoProces\index.adoc • Support for Auto-Processing
+9_Architecture\15_Individualsoftwareco\contents.txt • 253917.083919
+9_Architecture\15_Individualsoftwareco\index.adoc • Installation
+9_Architecture\16_APIcompatibility\contents.txt • 253917.083919
+9_Architecture\16_APIcompatibility\index.adoc • API compatibility
+9_Architecture\17_Consistency\contents.txt • 253917.083919
+9_Architecture\17_Consistency\index.adoc • Consistency
+9_Architecture\18_MultiTenancy\contents.txt • 253917.083919
+9_Architecture\18_MultiTenancy\contents2.txt
+9_Architecture\18_MultiTenancy\index.adoc • Multi-Tenancy
+2_FunctReq\3_BendandCutfunctional\11_SlotRecognition\contents.txt • 253917.083919
+2_FunctReq\3_BendandCutfunctional\11_SlotRecognition\index.adoc • Slot Recognition
+2_FunctReq\3_BendandCutfunctional\12_NotchOptimization\contents.txt • 253917.083919
+2_FunctReq\3_BendandCutfunctional\12_NotchOptimization\index.adoc • Notch Optimization
